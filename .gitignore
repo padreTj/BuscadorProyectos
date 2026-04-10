@@ -1,0 +1,12 @@
+venv/
+config.json
+__pycache__/
+*.pyc
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Logs
+*.log
